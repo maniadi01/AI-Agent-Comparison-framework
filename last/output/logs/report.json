@@ -1,0 +1,178 @@
+{
+    "summary": {
+        "ReactiveAgent": {
+            "success_rate": 0.0,
+            "avg_steps": 100.0,
+            "avg_latency_ms": 0.03450512886047363,
+            "avg_reward": -100.0,
+            "roi": 0.0
+        },
+        "QLearningReactiveAgent": {
+            "success_rate": 0.0,
+            "avg_steps": 100.0,
+            "avg_latency_ms": 0.01318812370300293,
+            "avg_reward": -478.0,
+            "roi": 0.0
+        },
+        "DeepRLAgent": {
+            "success_rate": 0.0,
+            "avg_steps": 100.0,
+            "avg_latency_ms": 0.12256503105163574,
+            "avg_reward": -494.0,
+            "roi": 0.0
+        },
+        "LLMAgent": {
+            "success_rate": 0.0,
+            "avg_steps": 100.0,
+            "avg_latency_ms": 90.29868841171265,
+            "avg_reward": -212.0,
+            "roi": 0.0
+        },
+        "EnhancedLLMAgent": {
+            "success_rate": 0.0,
+            "avg_steps": 100.0,
+            "avg_latency_ms": 108.53285431861877,
+            "avg_reward": -182.0,
+            "roi": 0.0
+        },
+        "HybridAgent": {
+            "success_rate": 0.5,
+            "avg_steps": 59.0,
+            "avg_latency_ms": 8.458291292190552,
+            "avg_reward": -208.5,
+            "roi": 0.9569947289241652
+        },
+        "AdaptiveHybridAgent": {
+            "success_rate": 0.0,
+            "avg_steps": 100.0,
+            "avg_latency_ms": 93.52412939071655,
+            "avg_reward": -172.0,
+            "roi": 0.0
+        },
+        "VisionMemoryAgent": {
+            "success_rate": 0.0,
+            "avg_steps": 100.0,
+            "avg_latency_ms": 131.07083559036255,
+            "avg_reward": -170.0,
+            "roi": 0.0
+        }
+    },
+    "anova": {
+        "f_value": 1.0,
+        "p_value": 0.4934043380174049
+    },
+    "raw_results": [
+        {
+            "agent_name": "ReactiveAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -100.0,
+            "latency_ms": 0.03700971603393555
+        },
+        {
+            "agent_name": "ReactiveAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -100.0,
+            "latency_ms": 0.03200054168701172
+        },
+        {
+            "agent_name": "QLearningReactiveAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -468.0,
+            "latency_ms": 0.013968944549560547
+        },
+        {
+            "agent_name": "QLearningReactiveAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -488.0,
+            "latency_ms": 0.012407302856445312
+        },
+        {
+            "agent_name": "DeepRLAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -500.0,
+            "latency_ms": 0.12544870376586914
+        },
+        {
+            "agent_name": "DeepRLAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -488.0,
+            "latency_ms": 0.11968135833740234
+        },
+        {
+            "agent_name": "LLMAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -196.0,
+            "latency_ms": 91.4487075805664
+        },
+        {
+            "agent_name": "LLMAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -228.0,
+            "latency_ms": 89.14866924285889
+        },
+        {
+            "agent_name": "EnhancedLLMAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -208.0,
+            "latency_ms": 106.6570496559143
+        },
+        {
+            "agent_name": "EnhancedLLMAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -156.0,
+            "latency_ms": 110.40865898132324
+        },
+        {
+            "agent_name": "HybridAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -500.0,
+            "latency_ms": 16.775319576263428
+        },
+        {
+            "agent_name": "HybridAgent",
+            "success": true,
+            "steps": 18,
+            "total_reward": 83.0,
+            "latency_ms": 0.14126300811767578
+        },
+        {
+            "agent_name": "AdaptiveHybridAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -160.0,
+            "latency_ms": 91.87723875045776
+        },
+        {
+            "agent_name": "AdaptiveHybridAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -184.0,
+            "latency_ms": 95.17102003097534
+        },
+        {
+            "agent_name": "VisionMemoryAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -152.0,
+            "latency_ms": 129.70800161361694
+        },
+        {
+            "agent_name": "VisionMemoryAgent",
+            "success": false,
+            "steps": 100,
+            "total_reward": -188.0,
+            "latency_ms": 132.43366956710815
+        }
+    ]
+}
